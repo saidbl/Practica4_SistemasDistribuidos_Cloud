@@ -6,7 +6,7 @@ public class ReplicatedEvent implements Serializable {
     private static final long serialVersionUID = 1L;
 
     public final long seq;
-    public final String eventType; // "SCALE_UP", "SCALE_DOWN", "NODE_DEAD"
+    public final String eventType;
     public final Object payload;
     public final long ts;
 
